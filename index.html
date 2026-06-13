@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Planner Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <h1>📊 Student Planner Pro</h1>
+        <p id="stats">Loading stats...</p>
+    </div>
+
+    <div class="add-box">
+        <input id="task" placeholder="Add new task">
+        <input id="time" type="time">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="controls">
+        <button onclick="filterAll()">All</button>
+        <button onclick="filterPending()">Pending</button>
+        <button onclick="filterDone()">Done</button>
+    </div>
+
+    <div id="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
